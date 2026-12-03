@@ -1,14 +1,14 @@
 {
-  "name": "AFK Bot",
+  "name": "FCSMP_Staff",
   "bot-account": {
-    "username": "PerzaanLive",
-    "password": "",
+    "username": "FCSMP_Staff",
+    "password": "Ruzaik2013",
     "type": "offline"
   },
   "server": {
-    "ip": "example.aternos.me",
-    "port": 92591,
-    "version": "1.21.1"
+    "ip": "FalconCraftSMP.aternos.me",
+    "port": 58122,
+    "version": "26.2"
   },
   "position": {
     "enabled": true,
@@ -31,7 +31,6 @@
       "repeat-delay": 500,
       "messages": [
         "I'm a regular player",
-        "Subscribe to Perzaan Gaming!",
         "I like to play Minecraft!"
       ]
     },
@@ -78,7 +77,7 @@
   },
   "discord": {
     "enabled": true,
-    "webhookUrl": "https://discord.com/api/webhooks/1472567640521183243/7DzSIaCSM_9-5DjzrlAuP9Tdj7Y3yAP6BHg3scKzhaRFdVk8ctWBlhOc7I8l5xC6Nqm3",
+    "webhookUrl": "https://discord.gg/wDbWQUpfg5",
     "events": {
       "connect": true,
       "disconnect": true,
